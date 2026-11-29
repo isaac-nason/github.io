@@ -71,9 +71,28 @@
 }
 
 .about-hardware-img {
-  border-radius: 8px; /* Softens the corners of the photo */
-  max-width: 100%;
-  animation: loadGlow 2s ease-in-out 0.5s 1; /* Runs once, half a second after page load */
+  width: 100%;
+  max-width: 290px;
+  height: auto;
+  border-radius: 12px;
+  display: inline-block;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  box-shadow: 0 0 8px rgba(0, 212, 255, 0.2);
+  animation: heartbeatGlow 2.2s ease-in-out 0.4s 1 forwards;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-hardware-img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(0, 212, 255, 0.55);
+}
+
+@keyframes heartbeatGlow {
+  0%   { box-shadow: 0 0 0 rgba(0, 212, 255, 0); }
+  25%  { box-shadow: 0 0 24px rgba(0, 212, 255, 0.75); }
+  45%  { box-shadow: 0 0 8px rgba(0, 212, 255, 0.25); }
+  68%  { box-shadow: 0 0 20px rgba(0, 212, 255, 0.65); }
+  100% { box-shadow: 0 0 8px rgba(0, 212, 255, 0.2); }
 }
 
 #attribution { display: none !important; }
