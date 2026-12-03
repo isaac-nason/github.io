@@ -1,7 +1,7 @@
 ---
 name: Pocket Titan — 4WD Autonomous Utility Rover (Preview)
 tools: [ESP32, nRF52840, Python, Computer Vision, Autodesk Fusion, PETG-CF]
-image: /assets/images/pocket-titan-preview.jpg
+image: /assets/images/pocket-titan-preview.png
 description: Heavy-duty modular 4WD utility rover built on aluminum extrusion and carbon-fiber reinforced polymers, combining dual-MCU telemetry, 9-DOF IMU sensor fusion, and ArUco visual tracking.
 ---
 
@@ -9,7 +9,7 @@ description: Heavy-duty modular 4WD utility rover built on aluminum extrusion an
 
 *Status: Active Hardware & Firmware R&D (Pre-Release Preview)*
 
-![Pocket Titan Bench Preview](/assets/images/pocket-titan-preview.jpg){: .img-fluid .rounded .mb-4}
+![Pocket Titan Bench Preview](/assets/images/pocket-titan-preview.png){: .img-fluid .rounded .mb-4}
 
 ## **Overview**
 
