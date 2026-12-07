@@ -9,7 +9,7 @@ permalink: /projects/aerotherm
 ### **Executive Summary**
 The AeroTherm system is a fully autonomous, heavy-lift drone designed for Search and Rescue (SAR) and industrial inspection. Designed to bypass standard relative thermal vision, the system integrates a headless Raspberry Pi 3 A+ and a FLIR Lepton 3.5 to detect, categorize, and log absolute temperature anomalies in real-time. 
 
-### Field Adoption: TILIK Landfill Fire Detection (Indonesia)
+**Field Adoption: TILIK Landfill Fire Detection (Indonesia)**
 
 In late 2026, the TILIK engineering team in Indonesia adapted AeroTherm's radiometric FLIR Lepton 3.5 pipeline for municipal landfill monitoring. They built a lightweight thermal pod for a DJI Mavic Air 2 paired with custom iPad and iPhone field apps. I advised the team on 2S buck power regulation, fixed-angle pitch compensation, FFC frame filtering, and corrosive gas protection. TILIK was selected for an Apple showcase and presented to Indonesia's regional Ministry of Industry. Follow their project on [LinkedIn](https://www.linkedin.com/company/tilik-tech/) and [Instagram](https://www.instagram.com/tilik.app).
 
